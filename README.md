@@ -21,8 +21,10 @@ Designed to be simple, lightweight, and efficient, with minimal resource consump
 - **Additional Device Support** – Can detect other devices that expose battery information through Windows device properties.
 
 ## 📸 Preview
+<img width="99" height="83" alt="image" src="https://github.com/user-attachments/assets/412b3976-a6db-4110-adbd-0e676c7ca0c6" />
 
-<!-- Add application screenshots here -->
+<img width="333" height="145" alt="image" src="https://github.com/user-attachments/assets/0401dc08-5463-49aa-9b76-933fd8ad7907" />
+
 
 ## 🛠️ Built With
 
